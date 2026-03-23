@@ -2,7 +2,7 @@
 ## NYT Articles & Comments Dataset
 ### Algorithms for Massive Datasets — University of Milan (2025/26)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1yZ49NtZkUJZ1R5isx1tkNUVb20zrlyTd?usp=sharing)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR_GITHUB_USERNAME/nyt-recommender-system/blob/main/recommender_system.ipynb)
 
 
 ## Overview
